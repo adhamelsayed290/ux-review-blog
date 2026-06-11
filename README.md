@@ -47,6 +47,6 @@ cd the-ux-review-blog
 
 3. Open `index.html` in your browser.
 
-## 👨‍💻 Author
+##  Author
 
 Developed by Adham Alashmawy.
