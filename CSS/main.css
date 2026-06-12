@@ -4,9 +4,13 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 /* #endregion normalize */
 
 /* #region Reset css */
+html {
+  scroll-behavior: smooth;
+}
 ::selection {
   background-color: #f5d15a;
   color: black;
